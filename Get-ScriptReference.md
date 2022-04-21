@@ -49,28 +49,10 @@ If set, will recursively find references.
 ---
 ### Syntax:
 ```PowerShell
-
-```
-```PowerShell
 Get-ScriptReference [-FilePath] <String[]> [-Recurse] [<CommonParameters>]
 ```
 ```PowerShell
-
-```
-```PowerShell
 Get-ScriptReference [-ScriptBlock] <ScriptBlock[]> [-Recurse] [<CommonParameters>]
-```
-```PowerShell
-
-```
-```PowerShell
-
-```
-```PowerShell
-
-```
-```PowerShell
-
 ```
 
 

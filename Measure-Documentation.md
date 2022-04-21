@@ -59,28 +59,10 @@ The name of the script being measured.
 ---
 ### Syntax:
 ```PowerShell
-
-```
-```PowerShell
 Measure-Documentation [-FilePath] <String> [<CommonParameters>]
 ```
 ```PowerShell
-
-```
-```PowerShell
 Measure-Documentation -ScriptBlock <ScriptBlock> [-Name <String>] [<CommonParameters>]
-```
-```PowerShell
-
-```
-```PowerShell
-
-```
-```PowerShell
-
-```
-```PowerShell
-
 ```
 
 

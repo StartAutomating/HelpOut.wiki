@@ -54,22 +54,7 @@ If provided without -OutputPath, will assume that a wiki resides in a sibling di
 ---
 ### Syntax:
 ```PowerShell
-
-```
-```PowerShell
 Save-MarkdownHelp [-Module <String[]>] [-OutputPath <String>] [-Wiki] [<CommonParameters>]
-```
-```PowerShell
-
-```
-```PowerShell
-
-```
-```PowerShell
-
-```
-```PowerShell
-
 ```
 
 

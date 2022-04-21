@@ -40,9 +40,6 @@ Get-MarkdownHelp [[-Name] <string>] [-Path <string>] [-Wiki] [-GitHubDocRoot <st
 ---
 ### Syntax:
 ```PowerShell
-
-```
-```PowerShell
 [32;1msyntaxItem[0m
 ```
 ```PowerShell
@@ -50,12 +47,6 @@ Get-MarkdownHelp [[-Name] <string>] [-Path <string>] [-Wiki] [-GitHubDocRoot <st
 ```
 ```PowerShell
 {@{name=Get-MarkdownHelp; CommonParameters=True; parameter=System.Object[]}}
-```
-```PowerShell
-
-```
-```PowerShell
-
 ```
 
 

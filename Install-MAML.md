@@ -151,22 +151,7 @@ If set, will return the files that were generated.
 ---
 ### Syntax:
 ```PowerShell
-
-```
-```PowerShell
 Install-MAML [-Module] <String[]> [-NoRefresh] [-Compact] [[-ScriptName] <String>] [-FunctionRoot <String[]>] [-NoRecurse] [[-Encoding] <Encoding>] [-Exclude <String[]>] [-NoVersion] [-Culture <CultureInfo>] [-PassThru] [<CommonParameters>]
-```
-```PowerShell
-
-```
-```PowerShell
-
-```
-```PowerShell
-
-```
-```PowerShell
-
 ```
 
 

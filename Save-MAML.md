@@ -101,28 +101,10 @@ If the command sets a ```[ConfirmImpact("Medium")]``` which is lower than ```$co
 ---
 ### Syntax:
 ```PowerShell
-
-```
-```PowerShell
 Save-MAML [-Compact] [-Culture <CultureInfo>] [-NoVersion] [-PassThru] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ```PowerShell
-
-```
-```PowerShell
 Save-MAML [-Module <String[]>] [-Compact] [-Culture <CultureInfo>] [-NoVersion] [-PassThru] [-WhatIf] [-Confirm] [<CommonParameters>]
-```
-```PowerShell
-
-```
-```PowerShell
-
-```
-```PowerShell
-
-```
-```PowerShell
-
 ```
 
 
