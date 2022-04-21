@@ -42,9 +42,9 @@ The name of or more commands.
 
 
 
-|Type    |Requried|Postion|PipelineInput        |
-|--------|--------|-------|---------------------|
-|String[]|false   |1      |true (ByPropertyName)|
+|Type            |Requried|Postion|PipelineInput        |
+|----------------|--------|-------|---------------------|
+|```[String[]]```|false   |1      |true (ByPropertyName)|
 ---
 #### **Module**
 
@@ -52,9 +52,9 @@ The name of one or more modules.
 
 
 
-|Type    |Requried|Postion|PipelineInput        |
-|--------|--------|-------|---------------------|
-|String[]|false   |named  |true (ByPropertyName)|
+|Type            |Requried|Postion|PipelineInput        |
+|----------------|--------|-------|---------------------|
+|```[String[]]```|false   |named  |true (ByPropertyName)|
 ---
 #### **CommandInfo**
 
@@ -62,9 +62,9 @@ The CommandInfo object (returned from Get-Command).
 
 
 
-|Type         |Requried|Postion|PipelineInput |
-|-------------|--------|-------|--------------|
-|CommandInfo[]|true    |named  |true (ByValue)|
+|Type                 |Requried|Postion|PipelineInput |
+|---------------------|--------|-------|--------------|
+|```[CommandInfo[]]```|true    |named  |true (ByValue)|
 ---
 #### **Compact**
 
@@ -72,9 +72,9 @@ If set, the generated MAML will be compact (no extra whitespace or indentation).
 
 
 
-|Type           |Requried|Postion|PipelineInput|
-|---------------|--------|-------|-------------|
-|SwitchParameter|false   |named  |false        |
+|Type          |Requried|Postion|PipelineInput|
+|--------------|--------|-------|-------------|
+|```[Switch]```|false   |named  |false        |
 ---
 #### **XML**
 
@@ -82,9 +82,9 @@ If set, will return the MAML as an XmlDocument.  The default is to return the MA
 
 
 
-|Type           |Requried|Postion|PipelineInput|
-|---------------|--------|-------|-------------|
-|SwitchParameter|false   |named  |false        |
+|Type          |Requried|Postion|PipelineInput|
+|--------------|--------|-------|-------------|
+|```[Switch]```|false   |named  |false        |
 ---
 #### **NoVersion**
 
@@ -93,9 +93,9 @@ This slightly reduces the size of the MAML file, and reduces the rate of changes
 
 
 
-|Type           |Requried|Postion|PipelineInput|
-|---------------|--------|-------|-------------|
-|SwitchParameter|false   |named  |false        |
+|Type          |Requried|Postion|PipelineInput|
+|--------------|--------|-------|-------------|
+|```[Switch]```|false   |named  |false        |
 ---
 
 
