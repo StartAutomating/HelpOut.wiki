@@ -11,114 +11,78 @@ Generates a Module's MAML file, and then saves it to the appropriate location.
 * ConvertTo-MAML
 ---
 ### Examples:
-#### EXAMPLE 1 -------------------------
+#### EXAMPLE 1
 ```PowerShell
 Save-Maml -Module HelpOut
 ```
 
-
-
-
-
-
-
-
-
-
-
-
-
-#### EXAMPLE 2 -------------------------
+#### EXAMPLE 2
 ```PowerShell
 Save-Maml -Module HelpOut -WhatIf
 ```
 
-
-
-
-
-
-
-
-
-
-
-
-
-#### EXAMPLE 3 -------------------------
+#### EXAMPLE 3
 ```PowerShell
 Save-Maml -Module HelpOut -PassThru
 ```
 
-
-
-
-
-
-
-
-
-
-
-
-
 ---
 ### Parameters:
 #### **Module**
-|Type    |Requried|
-|--------|--------|
-|String[]|false   |
 
 The name of one or more modules.
 
 
 
+|Type    |Requried|Postion|PipelineInput        |
+|--------|--------|-------|---------------------|
+|String[]|false   |named  |true (ByPropertyName)|
 #### **Compact**
-|Type           |Requried|
-|---------------|--------|
-|SwitchParameter|false   |
 
 If set, the generated MAML will be compact (no extra whitespace or indentation).  If not set, the MAML will be indented.
 
 
 
+|Type           |Requried|Postion|PipelineInput        |
+|---------------|--------|-------|---------------------|
+|SwitchParameter|false   |named  |true (ByPropertyName)|
 #### **Culture**
-|Type       |Requried|
-|-----------|--------|
-|CultureInfo|false   |
 
 If provided, will save the MAML to a different directory than the current UI culture.
 
 
 
+|Type       |Requried|Postion|PipelineInput        |
+|-----------|--------|-------|---------------------|
+|CultureInfo|false   |named  |true (ByPropertyName)|
 #### **NoVersion**
-|Type           |Requried|
-|---------------|--------|
-|SwitchParameter|false   |
 
 If set, the generate MAML will not contain a version number.  
 This slightly reduces the size of the MAML file, and reduces the rate of changes in the MAML file.
 
 
 
+|Type           |Requried|Postion|PipelineInput|
+|---------------|--------|-------|-------------|
+|SwitchParameter|false   |named  |false        |
 #### **PassThru**
-|Type           |Requried|
-|---------------|--------|
-|SwitchParameter|false   |
 
 If set, will return the files that were generated.
 
 
 
+|Type           |Requried|Postion|PipelineInput|
+|---------------|--------|-------|-------------|
+|SwitchParameter|false   |named  |false        |
 #### **WhatIf**
-|Type           |Requried|
-|---------------|--------|
-|SwitchParameter|false   |
 
+|Type           |Requried|Postion|PipelineInput|
+|---------------|--------|-------|-------------|
+|SwitchParameter|false   |named  |false        |
 #### **Confirm**
-|Type           |Requried|
-|---------------|--------|
-|SwitchParameter|false   |
 
+|Type           |Requried|Postion|PipelineInput|
+|---------------|--------|-------|-------------|
+|SwitchParameter|false   |named  |false        |
 
 
