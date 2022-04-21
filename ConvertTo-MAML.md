@@ -11,7 +11,7 @@ Converts command help to MAML (Microsoft Assistance Markup Language).
 ---
 ### Related:
 * [Get-Help](https://docs.microsoft.com/powershell/module/Microsoft.PowerShell.Core/Get-Help)
-* Save-MAML
+* [Save-MAML](Save-MAML)
 ---
 ### Examples:
 #### EXAMPLE 1

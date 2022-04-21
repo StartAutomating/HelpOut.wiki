@@ -19,8 +19,8 @@ Ideally, you should use the allcommands script
 
 ---
 ### Related:
-* Save-MAML
-* ConvertTo-MAML
+* [Save-MAML](Save-MAML)
+* [ConvertTo-MAML](ConvertTo-MAML)
 ---
 ### Examples:
 #### EXAMPLE 1

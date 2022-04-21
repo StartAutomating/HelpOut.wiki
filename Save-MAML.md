@@ -10,7 +10,7 @@ Generates a Module's MAML file, and then saves it to the appropriate location.
 
 ---
 ### Related:
-* ConvertTo-MAML
+* [ConvertTo-MAML](ConvertTo-MAML)
 ---
 ### Examples:
 #### EXAMPLE 1

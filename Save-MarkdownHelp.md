@@ -10,7 +10,7 @@ Get markdown help for each command in a module and saves it to the appropriate l
 
 ---
 ### Related:
-* Get-MarkdownHelp
+* [Get-MarkdownHelp](Get-MarkdownHelp)
 ---
 ### Examples:
 #### EXAMPLE 1
