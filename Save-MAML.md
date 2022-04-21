@@ -10,7 +10,7 @@ Generates a Module's MAML file, and then saves it to the appropriate location.
 
 ---
 ### Related:
-* ConvertTo-MAML
+* [ConvertTo-MAML](ConvertTo-MAML)
 ---
 ### Examples:
 #### EXAMPLE 1
@@ -82,11 +82,16 @@ If set, will return the files that were generated.
 |SwitchParameter|false   |named  |false        |
 ---
 #### **WhatIf**
--WhatIfis an automatic variable that is created when a command has ```[CmdletBinding(SupportsShouldProcess)]```.
+-WhatIf is an automatic variable that is created when a command has ```[CmdletBinding(SupportsShouldProcess)]```.
 -WhatIf is used to see what would happen, or return operations without executing them
 #### **Confirm**
--Confirmis an automatic variable that is created when a command has ```[CmdletBinding(SupportsShouldProcess)]```.
--Confirm is used to -Confirm each operation.  If you pass ```-Confirm:$false``` you will not be prompted.
-If the command sets a ```[ConfirmImpact("Medium")]``` which is lower than ```$confirmImpactPreference```, you will not be prompted unless -Confirm is passed
+-Confirm is an automatic variable that is created when a command has ```[CmdletBinding(SupportsShouldProcess)]```.
+-Confirm is used to -Confirm each operation.
+
+If you pass ```-Confirm:$false``` you will not be prompted.
+
+
+If the command sets a ```[ConfirmImpact("Medium")]``` which is lower than ```$confirmImpactPreference```, you will not be prompted unless -Confirm is passed.
+
 
 
