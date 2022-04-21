@@ -1,0 +1,101 @@
+
+ConvertTo-MAML
+--------------
+### Synopsis
+Converts command help to MAML
+
+---
+
+Converts command help to MAML (Microsoft Assistance Markup Language).
+
+---
+### Related:
+* [Get-Help](Get-Help)
+* [Save-MAML](Save-MAML)
+---
+### Examples:
+#### EXAMPLE 1
+```PowerShell
+ConvertTo-Maml -Name ConvertTo-Maml
+```
+
+#### EXAMPLE 2
+```PowerShell
+Get-Command ConvertTo-Maml | ConvertTo-Maml
+```
+
+#### EXAMPLE 3
+```PowerShell
+ConvertTo-Maml -Name ConvertTo-Maml -Compact
+```
+
+#### EXAMPLE 4
+```PowerShell
+ConvertTo-Maml -Name ConvertTo-Maml -XML
+```
+
+---
+### Parameters:
+#### **Name**
+
+The name of or more commands.
+
+
+
+|Type    |Requried|Postion|PipelineInput        |
+|--------|--------|-------|---------------------|
+|String[]|false   |1      |true (ByPropertyName)|
+---
+#### **Module**
+
+The name of one or more modules.
+
+
+
+|Type    |Requried|Postion|PipelineInput        |
+|--------|--------|-------|---------------------|
+|String[]|false   |named  |true (ByPropertyName)|
+---
+#### **CommandInfo**
+
+The CommandInfo object (returned from Get-Command).
+
+
+
+|Type         |Requried|Postion|PipelineInput |
+|-------------|--------|-------|--------------|
+|CommandInfo[]|true    |named  |true (ByValue)|
+---
+#### **Compact**
+
+If set, the generated MAML will be compact (no extra whitespace or indentation).  If not set, the MAML will be indented.
+
+
+
+|Type           |Requried|Postion|PipelineInput|
+|---------------|--------|-------|-------------|
+|SwitchParameter|false   |named  |false        |
+---
+#### **XML**
+
+If set, will return the MAML as an XmlDocument.  The default is to return the MAML as a string.
+
+
+
+|Type           |Requried|Postion|PipelineInput|
+|---------------|--------|-------|-------------|
+|SwitchParameter|false   |named  |false        |
+---
+#### **NoVersion**
+
+If set, the generate MAML will not contain a version number.  
+This slightly reduces the size of the MAML file, and reduces the rate of changes in the MAML file.
+
+
+
+|Type           |Requried|Postion|PipelineInput|
+|---------------|--------|-------|-------------|
+|SwitchParameter|false   |named  |false        |
+---
+
+
