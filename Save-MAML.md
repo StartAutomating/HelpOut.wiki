@@ -10,7 +10,7 @@ Generates a Module's MAML file, and then saves it to the appropriate location.
 
 ---
 ### Related:
-* [ConvertTo-MAML](ConvertTo-MAML)
+* ConvertTo-MAML
 ---
 ### Examples:
 #### EXAMPLE 1
@@ -93,5 +93,36 @@ If you pass ```-Confirm:$false``` you will not be prompted.
 
 If the command sets a ```[ConfirmImpact("Medium")]``` which is lower than ```$confirmImpactPreference```, you will not be prompted unless -Confirm is passed.
 
+---
+### Outputs:
+
+
+
+---
+### Syntax:
+```PowerShell
+
+```
+```PowerShell
+Save-MAML [-Compact] [-Culture <CultureInfo>] [-NoVersion] [-PassThru] [-WhatIf] [-Confirm] [<CommonParameters>]
+```
+```PowerShell
+
+```
+```PowerShell
+Save-MAML [-Module <String[]>] [-Compact] [-Culture <CultureInfo>] [-NoVersion] [-PassThru] [-WhatIf] [-Confirm] [<CommonParameters>]
+```
+```PowerShell
+
+```
+```PowerShell
+
+```
+```PowerShell
+
+```
+```PowerShell
+
+```
 
 
