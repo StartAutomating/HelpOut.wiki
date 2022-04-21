@@ -2,36 +2,53 @@
 Get-MarkdownHelp
 ----------------
 ### Synopsis
-
-Get-MarkdownHelp [[-Name] <string>] [-Path <string>] [-Wiki] [-GitHubDocRoot <string>] [<CommonParameters>]
-
+Gets Markdown Help
 
 ---
+
+Gets Help for a given command, in Markdown
+
+---
+### Related:
+* [Save-MarkdownHelp](Save-MarkdownHelp)
+---
+### Examples:
+#### EXAMPLE 1
+```PowerShell
+Get-MarkdownHelp Get-Help
+```
+
 ---
 ### Parameters:
-#### **GitHubDocRoot**
-
-|Type          |Requried|Postion|PipelineInput|
-|--------------|--------|-------|-------------|
-|```[string]```|false   |Named  |false        |
----
 #### **Name**
+
+The name of the specified command or concept.
+
+
 
 |Type          |Requried|Postion|PipelineInput        |
 |--------------|--------|-------|---------------------|
-|```[string]```|false   |0      |true (ByPropertyName)|
----
-#### **Path**
-
-|Type          |Requried|Postion|PipelineInput|
-|--------------|--------|-------|-------------|
-|```[string]```|false   |Named  |false        |
+|```[String]```|false   |1      |true (ByPropertyName)|
 ---
 #### **Wiki**
 
+If set, will generate a markdown wiki.  Links will be relative to the current path, and will not include the .md extensions
+
+
+
 |Type          |Requried|Postion|PipelineInput|
 |--------------|--------|-------|-------------|
-|```[switch]```|false   |Named  |false        |
+|```[Switch]```|false   |named  |false        |
+---
+#### **GitHubDocRoot**
+
+If set, will interlink documentation as if it were for GitHub pages, beneath a given directory
+
+
+
+|Type          |Requried|Postion|PipelineInput|
+|--------------|--------|-------|-------------|
+|```[String]```|false   |named  |false        |
 ---
 ### Outputs:
 
@@ -40,13 +57,7 @@ Get-MarkdownHelp [[-Name] <string>] [-Path <string>] [-Wiki] [-GitHubDocRoot <st
 ---
 ### Syntax:
 ```PowerShell
-[32;1msyntaxItem[0m
-```
-```PowerShell
-[32;1m----------[0m
-```
-```PowerShell
-{@{name=Get-MarkdownHelp; CommonParameters=True; parameter=System.Object[]}}
+Get-MarkdownHelp [[-Name] <String>] [-Wiki] [-GitHubDocRoot <String>] [<CommonParameters>]
 ```
 
 

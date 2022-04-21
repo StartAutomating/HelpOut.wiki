@@ -17,6 +17,11 @@ dir -Filter *.ps1 | Measure-Documentation
 
 #### EXAMPLE 2
 ```PowerShell
+Get-Command -Module HelpOut | Measure-Documentation
+```
+
+#### EXAMPLE 3
+```PowerShell
 Measure-Documentation {
     # This script has some documentation, and then a bunch of code that literally does nothing
     $null = $null # The null equivilancy 
