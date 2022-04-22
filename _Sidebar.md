@@ -1,0 +1,1 @@
+Testing if custom sidebar overrides automatic
