@@ -5,14 +5,15 @@ Save-MAML
 Saves a Module's MAML
 
 ---
+### Description
 
 Generates a Module's MAML file, and then saves it to the appropriate location.
 
 ---
-### Related:
+### Related Links
 * [ConvertTo-MAML](ConvertTo-MAML)
 ---
-### Examples:
+### Examples
 #### EXAMPLE 1
 ```PowerShell
 Save-Maml -Module HelpOut
@@ -29,7 +30,7 @@ Save-Maml -Module HelpOut -PassThru
 ```
 
 ---
-### Parameters:
+### Parameters
 #### **Module**
 
 The name of one or more modules.
@@ -94,12 +95,12 @@ If you pass ```-Confirm:$false``` you will not be prompted.
 If the command sets a ```[ConfirmImpact("Medium")]``` which is lower than ```$confirmImpactPreference```, you will not be prompted unless -Confirm is passed.
 
 ---
-### Outputs:
+### Outputs
 
 
 
 ---
-### Syntax:
+### Syntax
 ```PowerShell
 Save-MAML [-Compact] [-Culture <CultureInfo>] [-NoVersion] [-PassThru] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```

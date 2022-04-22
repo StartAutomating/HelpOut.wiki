@@ -5,20 +5,21 @@ Get-ScriptStory
 Gets a Script's story
 
 ---
+### Description
 
 Gets the Script's "Story"
 
 Script Stories are a simple markdown summary of all single-line comments within a script (aside from those in the param block).
 
 ---
-### Examples:
+### Examples
 #### EXAMPLE 1
 ```PowerShell
 Get-Command Get-ScriptStory | Get-ScriptStory
 ```
 
 ---
-### Parameters:
+### Parameters
 #### **ScriptBlock**
 
 A script block
@@ -55,7 +56,7 @@ The friendly names of code regions or begin,process, or end blocks.
 |-------------|--------|-------|-------------|
 |```[Int32]```|false   |named  |false        |
 ---
-### Syntax:
+### Syntax
 ```PowerShell
 Get-ScriptStory [-ScriptBlock] <ScriptBlock> [-RegionName <IDictionary>] [-HeadingSize <Int32>] [<CommonParameters>]
 ```

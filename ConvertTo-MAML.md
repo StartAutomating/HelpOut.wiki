@@ -5,15 +5,16 @@ ConvertTo-MAML
 Converts command help to MAML
 
 ---
+### Description
 
 Converts command help to MAML (Microsoft Assistance Markup Language).
 
 ---
-### Related:
+### Related Links
 * [Get-Help](https://docs.microsoft.com/powershell/module/Microsoft.PowerShell.Core/Get-Help)
 * [Save-MAML](Save-MAML)
 ---
-### Examples:
+### Examples
 #### EXAMPLE 1
 ```PowerShell
 ConvertTo-Maml -Name ConvertTo-Maml
@@ -35,7 +36,7 @@ ConvertTo-Maml -Name ConvertTo-Maml -XML
 ```
 
 ---
-### Parameters:
+### Parameters
 #### **Name**
 
 The name of or more commands.
@@ -97,7 +98,7 @@ This slightly reduces the size of the MAML file, and reduces the rate of changes
 |--------------|--------|-------|-------------|
 |```[Switch]```|false   |named  |false        |
 ---
-### Outputs:
+### Outputs
 
 
 
@@ -105,7 +106,7 @@ This slightly reduces the size of the MAML file, and reduces the rate of changes
 
 
 ---
-### Syntax:
+### Syntax
 ```PowerShell
 ConvertTo-MAML [-Compact] [-XML] [-NoVersion] [<CommonParameters>]
 ```

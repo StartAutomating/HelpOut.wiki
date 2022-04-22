@@ -5,18 +5,19 @@ Get-ScriptReference
 Gets a script's references
 
 ---
+### Description
 
 Gets the external references of a given PowerShell command.  These are the commands the script calls, and the types the script uses.
 
 ---
-### Examples:
+### Examples
 #### EXAMPLE 1
 ```PowerShell
 Get-Command Get-ScriptReference | Get-ScriptReference
 ```
 
 ---
-### Parameters:
+### Parameters
 #### **FilePath**
 
 The path to a file
@@ -47,7 +48,7 @@ If set, will recursively find references.
 |--------------|--------|-------|-------------|
 |```[Switch]```|false   |named  |false        |
 ---
-### Syntax:
+### Syntax
 ```PowerShell
 Get-ScriptReference [-FilePath] <String[]> [-Recurse] [<CommonParameters>]
 ```

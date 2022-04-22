@@ -5,21 +5,27 @@ Save-MarkdownHelp
 Saves a Module's Markdown Help
 
 ---
+### Description
 
 Get markdown help for each command in a module and saves it to the appropriate location.
 
 ---
-### Related:
+### Related Links
 * [Get-MarkdownHelp](Get-MarkdownHelp)
 ---
-### Examples:
+### Examples
 #### EXAMPLE 1
 ```PowerShell
-Save-MarkdownHelp -Module HelpOut
+Save-MarkdownHelp -Module HelpOut  # Save Markdown to HelpOut/docs
+```
+
+#### EXAMPLE 2
+```PowerShell
+Save-MarkdownHelp -Module HelpOut -Wiki # Save Markdown to ../HelpOut.wiki
 ```
 
 ---
-### Parameters:
+### Parameters
 #### **Module**
 
 The name of one or more modules.
@@ -52,7 +58,7 @@ If provided without -OutputPath, will assume that a wiki resides in a sibling di
 |--------------|--------|-------|---------------------|
 |```[Switch]```|false   |named  |true (ByPropertyName)|
 ---
-### Syntax:
+### Syntax
 ```PowerShell
 Save-MarkdownHelp [-Module <String[]>] [-OutputPath <String>] [-Wiki] [<CommonParameters>]
 ```

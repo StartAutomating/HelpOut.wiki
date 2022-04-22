@@ -5,21 +5,22 @@ Get-MarkdownHelp
 Gets Markdown Help
 
 ---
+### Description
 
 Gets Help for a given command, in Markdown
 
 ---
-### Related:
+### Related Links
 * [Save-MarkdownHelp](Save-MarkdownHelp)
 ---
-### Examples:
+### Examples
 #### EXAMPLE 1
 ```PowerShell
 Get-MarkdownHelp Get-Help
 ```
 
 ---
-### Parameters:
+### Parameters
 #### **Name**
 
 The name of the specified command or concept.
@@ -50,12 +51,12 @@ If set, will interlink documentation as if it were for GitHub pages, beneath a g
 |--------------|--------|-------|-------------|
 |```[String]```|false   |named  |false        |
 ---
-### Outputs:
+### Outputs
 
 
 
 ---
-### Syntax:
+### Syntax
 ```PowerShell
 Get-MarkdownHelp [[-Name] <String>] [-Wiki] [-GitHubDocRoot <String>] [<CommonParameters>]
 ```

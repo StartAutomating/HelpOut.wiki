@@ -5,6 +5,7 @@ Install-MAML
 Installs MAML into a module
 
 ---
+### Description
 
 Installs MAML into a module.  
 
@@ -18,18 +19,18 @@ You should then include this script in your module import.
 Ideally, you should use the allcommands script
 
 ---
-### Related:
+### Related Links
 * [Save-MAML](Save-MAML)
 * [ConvertTo-MAML](ConvertTo-MAML)
 ---
-### Examples:
+### Examples
 #### EXAMPLE 1
 ```PowerShell
 Install-MAML -Module HelpOut
 ```
 
 ---
-### Parameters:
+### Parameters
 #### **Module**
 
 The name of one or more modules.
@@ -141,7 +142,7 @@ If set, will return the files that were generated.
 |--------------|--------|-------|---------------------|
 |```[Switch]```|false   |named  |true (ByPropertyName)|
 ---
-### Outputs:
+### Outputs
 
 
 
@@ -149,7 +150,7 @@ If set, will return the files that were generated.
 
 
 ---
-### Syntax:
+### Syntax
 ```PowerShell
 Install-MAML [-Module] <String[]> [-NoRefresh] [-Compact] [[-ScriptName] <String>] [-FunctionRoot <String[]>] [-NoRecurse] [[-Encoding] <Encoding>] [-Exclude <String[]>] [-NoVersion] [-Culture <CultureInfo>] [-PassThru] [<CommonParameters>]
 ```

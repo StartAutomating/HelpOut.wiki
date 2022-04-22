@@ -1,28 +1,29 @@
 
-Measure-Documentation
----------------------
+Measure-Help
+------------
 ### Synopsis
 Determines the percentage of documentation
 
 ---
+### Description
 
 Determines the percentage of documentation in a given script
 
 ---
-### Examples:
+### Examples
 #### EXAMPLE 1
 ```PowerShell
-dir -Filter *.ps1 | Measure-Documentation
+dir -Filter *.ps1 | Measure-Help
 ```
 
 #### EXAMPLE 2
 ```PowerShell
-Get-Command -Module HelpOut | Measure-Documentation
+Get-Command -Module HelpOut | Measure-Help
 ```
 
 #### EXAMPLE 3
 ```PowerShell
-Measure-Documentation {
+Measure-Help {
     # This script has some documentation, and then a bunch of code that literally does nothing
     $null = $null # The null equivilancy 
     $null * 500 # x times nothing is still nothing
@@ -31,7 +32,7 @@ Measure-Documentation {
 ```
 
 ---
-### Parameters:
+### Parameters
 #### **FilePath**
 
 The path to the file
@@ -62,12 +63,12 @@ The name of the script being measured.
 |--------------|--------|-------|---------------------|
 |```[String]```|false   |named  |true (ByPropertyName)|
 ---
-### Syntax:
+### Syntax
 ```PowerShell
-Measure-Documentation [-FilePath] <String> [<CommonParameters>]
+Measure-Help [-FilePath] <String> [<CommonParameters>]
 ```
 ```PowerShell
-Measure-Documentation -ScriptBlock <ScriptBlock> [-Name <String>] [<CommonParameters>]
+Measure-Help -ScriptBlock <ScriptBlock> [-Name <String>] [<CommonParameters>]
 ```
 
 
