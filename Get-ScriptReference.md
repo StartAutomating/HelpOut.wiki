@@ -1,6 +1,7 @@
 
 Get-ScriptReference
 -------------------
+---
 ### Synopsis
 Gets a script's references
 
@@ -55,5 +56,7 @@ Get-ScriptReference [-FilePath] <String[]> [-Recurse] [<CommonParameters>]
 ```PowerShell
 Get-ScriptReference [-ScriptBlock] <ScriptBlock[]> [-Recurse] [<CommonParameters>]
 ```
+---
+### Notes
 
 

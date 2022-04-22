@@ -1,6 +1,7 @@
 
 ConvertTo-MAML
 --------------
+---
 ### Synopsis
 Converts command help to MAML
 
@@ -98,6 +99,12 @@ This slightly reduces the size of the MAML file, and reduces the rate of changes
 |--------------|--------|-------|-------------|
 |```[Switch]```|false   |named  |false        |
 ---
+---
+### Inputs
+[Management.Automation.CommandInfo]
+Accepts a command
+
+---
 ### Outputs
 [String]
 The MAML, as a String.  This is the default.
@@ -121,5 +128,7 @@ ConvertTo-MAML [-Module <String[]>] [-Compact] [-XML] [-NoVersion] [<CommonParam
 ```PowerShell
 ConvertTo-MAML -CommandInfo <CommandInfo[]> [-Compact] [-XML] [-NoVersion] [<CommonParameters>]
 ```
+---
+### Notes
 
 

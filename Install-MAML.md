@@ -1,6 +1,7 @@
 
 Install-MAML
 ------------
+---
 ### Synopsis
 Installs MAML into a module
 
@@ -154,5 +155,7 @@ System.IO.FileInfo
 ```PowerShell
 Install-MAML [-Module] <String[]> [-NoRefresh] [-Compact] [[-ScriptName] <String>] [-FunctionRoot <String[]>] [-NoRecurse] [[-Encoding] <Encoding>] [-Exclude <String[]>] [-NoVersion] [-Culture <CultureInfo>] [-PassThru] [<CommonParameters>]
 ```
+---
+### Notes
 
 
