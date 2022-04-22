@@ -1,7 +1,6 @@
 
 Get-ScriptReference
 -------------------
----
 ### Synopsis
 Gets a script's references
 
@@ -57,6 +56,5 @@ Get-ScriptReference [-FilePath] <String[]> [-Recurse] [<CommonParameters>]
 Get-ScriptReference [-ScriptBlock] <ScriptBlock[]> [-Recurse] [<CommonParameters>]
 ```
 ---
-### Notes
 
 

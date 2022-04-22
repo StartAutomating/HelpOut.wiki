@@ -1,7 +1,6 @@
 
 Measure-Help
 ------------
----
 ### Synopsis
 Determines the percentage of documentation
 
@@ -75,6 +74,5 @@ Measure-Help [-FilePath] <String> [<CommonParameters>]
 Measure-Help -ScriptBlock <ScriptBlock> [-Name <String>] [<CommonParameters>]
 ```
 ---
-### Notes
 
 

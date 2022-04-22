@@ -1,7 +1,6 @@
 
 Save-MarkdownHelp
 -----------------
----
 ### Synopsis
 Saves a Module's Markdown Help
 
@@ -64,6 +63,5 @@ If provided without -OutputPath, will assume that a wiki resides in a sibling di
 Save-MarkdownHelp [-Module <String[]>] [-OutputPath <String>] [-Wiki] [<CommonParameters>]
 ```
 ---
-### Notes
 
 

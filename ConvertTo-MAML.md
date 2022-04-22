@@ -1,7 +1,6 @@
 
 ConvertTo-MAML
 --------------
----
 ### Synopsis
 Converts command help to MAML
 
@@ -129,6 +128,5 @@ ConvertTo-MAML [-Module <String[]>] [-Compact] [-XML] [-NoVersion] [<CommonParam
 ConvertTo-MAML -CommandInfo <CommandInfo[]> [-Compact] [-XML] [-NoVersion] [<CommonParameters>]
 ```
 ---
-### Notes
 
 

@@ -1,7 +1,6 @@
 
 Get-MarkdownHelp
 ----------------
----
 ### Synopsis
 Gets Markdown Help
 
@@ -64,6 +63,5 @@ The documentation for a single command, in Markdown.
 Get-MarkdownHelp [[-Name] <String>] [-Wiki] [-GitHubDocRoot <String>] [<CommonParameters>]
 ```
 ---
-### Notes
 
 

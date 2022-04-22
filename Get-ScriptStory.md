@@ -1,7 +1,6 @@
 
 Get-ScriptStory
 ---------------
----
 ### Synopsis
 Gets a Script's story
 
@@ -65,6 +64,5 @@ Get-ScriptStory [-ScriptBlock] <ScriptBlock> [-RegionName <IDictionary>] [-Headi
 Get-ScriptStory [-Text] <String> [-RegionName <IDictionary>] [-HeadingSize <Int32>] [<CommonParameters>]
 ```
 ---
-### Notes
 
 

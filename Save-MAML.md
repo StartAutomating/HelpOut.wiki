@@ -1,7 +1,6 @@
 
 Save-MAML
 ---------
----
 ### Synopsis
 Saves a Module's MAML
 
@@ -90,11 +89,11 @@ If set, will return the files that were generated.
 -Confirm is an automatic variable that is created when a command has ```[CmdletBinding(SupportsShouldProcess)]```.
 -Confirm is used to -Confirm each operation.
     
-    If you pass ```-Confirm:$false``` you will not be prompted.
+If you pass ```-Confirm:$false``` you will not be prompted.
     
     
-    If the command sets a ```[ConfirmImpact("Medium")]``` which is lower than ```$confirmImpactPreference```, you will not be prompted unless -Confirm is passed.
-    
+If the command sets a ```[ConfirmImpact("Medium")]``` which is lower than ```$confirmImpactPreference```, you will not be prompted unless -Confirm is passed.
+
 ---
 ### Outputs
 System.Nullable
@@ -109,6 +108,5 @@ Save-MAML [-Compact] [-Culture <CultureInfo>] [-NoVersion] [-PassThru] [-WhatIf]
 Save-MAML [-Module <String[]>] [-Compact] [-Culture <CultureInfo>] [-NoVersion] [-PassThru] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 ---
-### Notes
 
 
