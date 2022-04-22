@@ -99,10 +99,12 @@ This slightly reduces the size of the MAML file, and reduces the rate of changes
 |```[Switch]```|false   |named  |false        |
 ---
 ### Outputs
+[String]
+The MAML, as a String.  This is the default.
 
 
-
-
+[Xml]
+The MAML, as an XmlDocument (when -XML is passed in)
 
 
 ---

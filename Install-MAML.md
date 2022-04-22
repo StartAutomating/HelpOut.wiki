@@ -143,10 +143,10 @@ If set, will return the files that were generated.
 |```[Switch]```|false   |named  |true (ByPropertyName)|
 ---
 ### Outputs
+System.Nullable
 
 
-
-
+System.IO.FileInfo
 
 
 ---

@@ -52,7 +52,9 @@ If set, will interlink documentation as if it were for GitHub pages, beneath a g
 |```[String]```|false   |named  |false        |
 ---
 ### Outputs
+[string]
 
+The documentation for a single command, in Markdown.
 
 
 ---

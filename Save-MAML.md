@@ -96,7 +96,7 @@ If the command sets a ```[ConfirmImpact("Medium")]``` which is lower than ```$co
 
 ---
 ### Outputs
-
+System.Nullable
 
 
 ---
