@@ -98,7 +98,6 @@ This slightly reduces the size of the MAML file, and reduces the rate of changes
 |--------------|--------|-------|-------------|
 |```[Switch]```|false   |named  |false        |
 ---
----
 ### Inputs
 [Management.Automation.CommandInfo]
 Accepts a command
